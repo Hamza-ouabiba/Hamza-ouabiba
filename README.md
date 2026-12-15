@@ -3,7 +3,7 @@
 I'm:
 
 - 🌍 From Morocco
-- 💻 A Software Engineering Student
+- 💻 A Software Engineer
 - 🛠️ Interested in Java , Linux , c++ 
 
 ### 📫 Connect with me:
